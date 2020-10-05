@@ -10,3 +10,4 @@ https://rust-lang-nursery.github.io/rust-cookbook/file/dir.html
 
 https://ostechnix.com/monitor-file-changes-using-fswatch-linux/
 https://linux.die.net/man/7/inotify
+https://docs.rs/inotify/0.8.3/inotify/
